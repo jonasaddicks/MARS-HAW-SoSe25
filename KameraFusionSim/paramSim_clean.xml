@@ -1,0 +1,73 @@
+<root>
+<camera_matrix_0 type_id="opencv-matrix">\
+  <rows>3</rows><cols>3</cols><dt>f</dt>\
+  <data>1000 0 960 0 1000 540 0 0 1</data>\
+</camera_matrix_0>\
+<camera_distortion_0 type_id="opencv-matrix">\
+  <rows>1</rows><cols>5</cols><dt>f</dt>\
+  <data>0 0 0 0 0</data>\
+</camera_distortion_0>\
+<camera_pose_0 type_id="opencv-matrix">\
+  <rows>4</rows><cols>4</cols><dt>f</dt>\
+  <data>\
+    0.70710678 -0.70710678 0 0\
+    0.33129458 0.33129458 0.88345221 -2.65035663\
+    -0.62469505 -0.62469505 0.46852129 -1.40556386\
+    0 0 0 1\
+  </data>\
+</camera_pose_0>\
+\
+<camera_matrix_1 type_id="opencv-matrix">\
+  <rows>3</rows><cols>3</cols><dt>f</dt>\
+  <data>1020 0 950 0 980 545 0 0 1</data>\
+</camera_matrix_1>\
+<camera_distortion_1 type_id="opencv-matrix">\
+  <rows>1</rows><cols>5</cols><dt>f</dt>\
+  <data>0 0 0 0 0</data>\
+</camera_distortion_1>\
+<camera_pose_1 type_id="opencv-matrix">\
+  <rows>4</rows><cols>4</cols><dt>f</dt>\
+  <data>\
+    -0.70710678 -0.70710678 0 0\
+    0.33129458 -0.33129458 0.88345221 -2.65035663\
+    -0.62469505 0.62469505 0.46852129 -1.40556386\
+    0 0 0 1\
+  </data>\
+</camera_pose_1>\
+\
+<camera_matrix_2 type_id="opencv-matrix">\
+  <rows>3</rows><cols>3</cols><dt>f</dt>\
+  <data>980 0 970 0 990 535 0 0 1</data>\
+</camera_matrix_2>\
+<camera_distortion_2 type_id="opencv-matrix">\
+  <rows>1</rows><cols>5</cols><dt>f</dt>\
+  <data>0 0 0 0 0</data>\
+</camera_distortion_2>\
+<camera_pose_2 type_id="opencv-matrix">\
+  <rows>4</rows><cols>4</cols><dt>f</dt>\
+  <data>\
+    -0.70710678 0.70710678 0 0\
+    -0.33129458 -0.33129458 0.88345221 -2.65035663\
+    0.62469505 0.62469505 0.46852129 -1.40556386\
+    0 0 0 1\
+  </data>\
+</camera_pose_2>\
+\
+<camera_matrix_3 type_id="opencv-matrix">\
+  <rows>3</rows><cols>3</cols><dt>f</dt>\
+  <data>995 0 960 0 1010 550 0 0 1</data>\
+</camera_matrix_3>\
+<camera_distortion_3 type_id="opencv-matrix">\
+  <rows>1</rows><cols>5</cols><dt>f</dt>\
+  <data>0 0 0 0 0</data>\
+</camera_distortion_3>\
+<camera_pose_3 type_id="opencv-matrix">\
+  <rows>4</rows><cols>4</cols><dt>f</dt>\
+  <data>\
+    0.70710678 0.70710678 0 0\
+    -0.33129458 0.33129458 0.88345221 -2.65035663\
+    -0.62469505 0.62469505 0.46852129 -1.40556386\
+    0 0 0 1\
+  </data>\
+</camera_pose_3>
+</root>

@@ -1,0 +1,118 @@
+{
+  "timeStamp": 0,
+  "version": "1.0",
+  "frames": [
+    {
+      "clientId": 4,
+      "sensorId": 0,
+      "skeletons": [
+        {
+          "skeletonId": "pers0",
+          "joints": {
+            "nose": {"x": 0.0, "y": 0.0, "confidence": 0.0},
+            "left_eye": {"x": 0.0, "y": 0.0, "confidence": 0.0},
+            "right_eye": {"x": 0.0, "y": 0.0, "confidence": 0.0},
+            "left_ear": {"x": 0.0, "y": 0.0, "confidence": 0.0},
+            "right_ear": {"x": 0.0, "y": 0.0, "confidence": 0.0},
+            "left_shoulder": {"x": 0.0, "y": 0.0, "confidence": 0.0},
+            "right_shoulder": {"x": 0.0, "y": 0.0, "confidence": 0.0},
+            "left_elbow": {"x": 0.0, "y": 0.0, "confidence": 0.0},
+            "right_elbow": {"x": 0.0, "y": 0.0, "confidence": 0.0},
+            "left_wrist": {"x": 0.0, "y": 0.0, "confidence": 0.0},
+            "right_wrist": {"x": 0.0, "y": 0.0, "confidence": 0.0},
+            "left_hip": {"x": 0.0, "y": 0.0, "confidence": 0.0},
+            "right_hip": {"x": 0.0, "y": 0.0, "confidence": 0.0},
+            "left_knee": {"x": 0.0, "y": 0.0, "confidence": 0.0},
+            "right_knee": {"x": 0.0, "y": 0.0, "confidence": 0.0},
+            "left_ankle": {"x": 0.0, "y": 0.0, "confidence": 0.0},
+            "right_ankle": {"x": 0.0, "y": 0.0, "confidence": 0.0}
+          }
+        }
+      ]
+    },
+    {
+      "clientId": 5,
+      "sensorId": 0,
+      "skeletons": [
+        {
+          "skeletonId": "pers0",
+          "joints": {
+            "nose": {"x": 0.0, "y": 0.0, "confidence": 0.0},
+            "left_eye": {"x": 0.0, "y": 0.0, "confidence": 0.0},
+            "right_eye": {"x": 0.0, "y": 0.0, "confidence": 0.0},
+            "left_ear": {"x": 0.0, "y": 0.0, "confidence": 0.0},
+            "right_ear": {"x": 0.0, "y": 0.0, "confidence": 0.0},
+            "left_shoulder": {"x": 0.0, "y": 0.0, "confidence": 0.0},
+            "right_shoulder": {"x": 0.0, "y": 0.0, "confidence": 0.0},
+            "left_elbow": {"x": 0.0, "y": 0.0, "confidence": 0.0},
+            "right_elbow": {"x": 0.0, "y": 0.0, "confidence": 0.0},
+            "left_wrist": {"x": 0.0, "y": 0.0, "confidence": 0.0},
+            "right_wrist": {"x": 0.0, "y": 0.0, "confidence": 0.0},
+            "left_hip": {"x": 0.0, "y": 0.0, "confidence": 0.0},
+            "right_hip": {"x": 0.0, "y": 0.0, "confidence": 0.0},
+            "left_knee": {"x": 0.0, "y": 0.0, "confidence": 0.0},
+            "right_knee": {"x": 0.0, "y": 0.0, "confidence": 0.0},
+            "left_ankle": {"x": 0.0, "y": 0.0, "confidence": 0.0},
+            "right_ankle": {"x": 0.0, "y": 0.0, "confidence": 0.0}
+          }
+        }
+      ]
+    },
+    {
+      "clientId": 6,
+      "sensorId": 0,
+      "skeletons": [
+        {
+          "skeletonId": "pers0",
+          "joints": {
+            "nose": {"x": 0.0, "y": 0.0, "confidence": 0.0},
+            "left_eye": {"x": 0.0, "y": 0.0, "confidence": 0.0},
+            "right_eye": {"x": 0.0, "y": 0.0, "confidence": 0.0},
+            "left_ear": {"x": 0.0, "y": 0.0, "confidence": 0.0},
+            "right_ear": {"x": 0.0, "y": 0.0, "confidence": 0.0},
+            "left_shoulder": {"x": 0.0, "y": 0.0, "confidence": 0.0},
+            "right_shoulder": {"x": 0.0, "y": 0.0, "confidence": 0.0},
+            "left_elbow": {"x": 0.0, "y": 0.0, "confidence": 0.0},
+            "right_elbow": {"x": 0.0, "y": 0.0, "confidence": 0.0},
+            "left_wrist": {"x": 0.0, "y": 0.0, "confidence": 0.0},
+            "right_wrist": {"x": 0.0, "y": 0.0, "confidence": 0.0},
+            "left_hip": {"x": 0.0, "y": 0.0, "confidence": 0.0},
+            "right_hip": {"x": 0.0, "y": 0.0, "confidence": 0.0},
+            "left_knee": {"x": 0.0, "y": 0.0, "confidence": 0.0},
+            "right_knee": {"x": 0.0, "y": 0.0, "confidence": 0.0},
+            "left_ankle": {"x": 0.0, "y": 0.0, "confidence": 0.0},
+            "right_ankle": {"x": 0.0, "y": 0.0, "confidence": 0.0}
+          }
+        }
+      ]
+    },
+    {
+      "clientId": 7,
+      "sensorId": 0,
+      "skeletons": [
+        {
+          "skeletonId": "pers0",
+          "joints": {
+            "nose": {"x": 0.0, "y": 0.0, "confidence": 0.0},
+            "left_eye": {"x": 0.0, "y": 0.0, "confidence": 0.0},
+            "right_eye": {"x": 0.0, "y": 0.0, "confidence": 0.0},
+            "left_ear": {"x": 0.0, "y": 0.0, "confidence": 0.0},
+            "right_ear": {"x": 0.0, "y": 0.0, "confidence": 0.0},
+            "left_shoulder": {"x": 0.0, "y": 0.0, "confidence": 0.0},
+            "right_shoulder": {"x": 0.0, "y": 0.0, "confidence": 0.0},
+            "left_elbow": {"x": 0.0, "y": 0.0, "confidence": 0.0},
+            "right_elbow": {"x": 0.0, "y": 0.0, "confidence": 0.0},
+            "left_wrist": {"x": 0.0, "y": 0.0, "confidence": 0.0},
+            "right_wrist": {"x": 0.0, "y": 0.0, "confidence": 0.0},
+            "left_hip": {"x": 0.0, "y": 0.0, "confidence": 0.0},
+            "right_hip": {"x": 0.0, "y": 0.0, "confidence": 0.0},
+            "left_knee": {"x": 0.0, "y": 0.0, "confidence": 0.0},
+            "right_knee": {"x": 0.0, "y": 0.0, "confidence": 0.0},
+            "left_ankle": {"x": 0.0, "y": 0.0, "confidence": 0.0},
+            "right_ankle": {"x": 0.0, "y": 0.0, "confidence": 0.0}
+          }
+        }
+      ]
+    }
+  ]
+}

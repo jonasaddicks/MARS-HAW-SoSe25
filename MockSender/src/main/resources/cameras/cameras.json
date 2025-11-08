@@ -1,0 +1,50 @@
+{
+  "4": {
+    "registeredAt": 1749560720000,
+    "ip": "172.18.18.104",
+    "id": 4,
+    "sensors": [
+      {
+        "type": "Camera2D",
+        "id": 0,
+        "name": "uvcvideo DFK 37BUR0521"
+      }
+    ]
+  },
+  "5": {
+    "registeredAt": 1749560720000,
+    "ip": "172.18.18.105",
+    "id": 5,
+    "sensors": [
+      {
+        "type": "Camera2D",
+        "id": 0,
+        "name": "uvcvideo DFK 37BUR0521"
+      }
+    ]
+  },
+  "6": {
+    "registeredAt": 1749560720000,
+    "ip": "172.18.18.106",
+    "id": 6,
+    "sensors": [
+      {
+        "type": "Camera2D",
+        "id": 0,
+        "name": "uvcvideo DFK 37BUR0521"
+      }
+    ]
+  },
+  "7": {
+    "registeredAt": 1749560720000,
+    "ip": "172.18.18.107",
+    "id": 7,
+    "sensors": [
+      {
+        "type": "Camera2D",
+        "id": 0,
+        "name": "uvcvideo DFK 37BUR0521"
+      }
+    ]
+  }
+}

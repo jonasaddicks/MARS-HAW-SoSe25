@@ -1,0 +1,43 @@
+[project]
+name = "FuseComponent"
+version = "1.0.0"
+description = "This application is part of the MARS Motion Lab project. It serves as a submodule responsible for collecting multiple streams of synchronized 2D skeleton data from different cameras, performing triangulation, and generating a unified 3D representation."
+authors = [
+    { name = "Jonas Addicks", email = "jonas.addicks@haw-hamburg.de"},
+    { name = "Reyhaneh Biabani"},
+    { name = "Mukhtar Leigh-Jah"}
+]
+readme = "FUSE.md"
+license = "MIT"
+requires-python = ">=3.12"
+dependencies = [
+    "annotated-types>=0.7.0",
+    "numpy>=2.3.1",
+    "pydantic>=2.11.7",
+    "pydantic_core>=2.33.2",
+    "pydantic-settings>=2.10.1",
+    "python-dotenv>=1.1.1",
+    "pyzmq>=27.0.0",
+    "requests>=2.32.4",
+    "typing_extensions>=4.14.1",
+    "typing-inspection>=0.4.1",
+]
+keywords = ["skeleton", "3d-reconstruction", "triangulation", "zeromq"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Intended Audience :: Science/Research"
+]
+
+[project.scripts]
+fusecomponent = "FuseComponent.core.data_fusion:cli_main"
+
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

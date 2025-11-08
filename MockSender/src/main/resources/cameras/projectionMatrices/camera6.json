@@ -1,0 +1,28 @@
+{
+  "status": "success",
+  "message": "Operation completed successfully",
+  "data": {
+    "clientId": 6,
+    "sensorId": 0,
+    "matrix": [
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ]
+  }
+}
